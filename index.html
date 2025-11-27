@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debug Quest: A Aventura do Saber</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+
+    <div id="start-screen" class="start-screen">
+        <div class="start-content">
+            <img src="./logo.png" alt="Logo">
+            <p>Seja bem-vindo(a) à aventura do conhecimento!</p>
+            <p class="warning-text">⚠️ <strong>Regra do Jogo:</strong> A cada erro, seu progresso é zerado. Pense bem antes de responder!</p>
+            <button id="start-button" class="start-button">COMEÇAR A QUEST!</button>
+        </div>
+    </div>
+    
+    <div class="container hidden" id="quiz-container">
+        <img src="./logo.png" alt="Logo">
+        <div class="progress-area">
+            <h2>🏆 Nível <span id="current-level">1</span></h2>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p id="progress-text">Acertos para o próximo nível: <span id="needed-answers">3</span></p>
+            <div id="reward-display" class="reward-display hidden"></div>
+        </div>
+        
+        <hr>
+
+        <div class="quiz-area">
+            <p class="difficulty-label" id="difficulty-label"></p>
+            <div id="question-text" class="question-text">Carregando pergunta...</div>
+            
+            <div id="options-container" class="options-container">
+                </div>
+
+            <div id="feedback-message" class="feedback-message hidden"></div>
+            <button id="next-button" class="next-button hidden">Próxima Quest! 🚀</button>
+        </div>
+    </div>
+
+    ...
+            <button id="next-button" class="next-button hidden">Próxima Quest! 🚀</button>
+        </div>
+    </div>
+
+    <div id="triumph-screen" class="triumph-screen hidden">
+        <div class="triumph-content">
+            <h1>🏆 Missão Cumprida! 🏆</h1>
+            <p>Você acertou 9 questões e alcançou o triunfo! Insira suas iniciais para registrar a glória:</p>
+            <form id="initials-form">
+                <input type="text" id="user-initials" maxlength="3" required placeholder="Ex: G M N">
+                <button type="submit" class="start-button">REGISTRAR PONTUAÇÃO</button>
+            </form>
+        </div>
+        
+        <div id="confetti-container" class="confetti-container hidden">
+            </div>
+
+        <div id="results-screen" class="results-screen hidden">
+            <h2 id="final-message"></h2>
+            <p class="score-display">Iniciais do Campeão: <span id="display-initials"></span></p>
+            <p>Parabéns por sua Debug Quest!</p>
+            <button id="restart-button" class="next-button">JOGAR NOVAMENTE</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

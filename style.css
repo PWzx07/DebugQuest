@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #4CAF50;
+    --secondary-color: #FF9800;
+    --background-color: #E0F7FA;
+    --text-color: #333;
+    --error-color: #F44336;
+}
+
+body {
+    font-family: 'Fredoka', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: var(--primary-color);
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.progress-area {
+    margin-bottom: 30px;
+    padding: 15px;
+    background: #fff3e0;
+    border-radius: 10px;
+    border: 2px solid var(--secondary-color);
+}
+
+.progress-bar-container {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+    height: 25px;
+    border: 1px solid #aaa;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: var(--primary-color);
+    transition: width 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.reward-display {
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #ffcc80;
+    color: #a0522d;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 1px dashed var(--secondary-color);
+}
+
+.difficulty-label {
+    font-weight: bold;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.question-text {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f1f8e9;
+    border-radius: 10px;
+    border-left: 5px solid var(--primary-color);
+    text-align: left;
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-button {
+    background-color: #ffffff;
+    border: 2px solid var(--secondary-color);
+    color: var(--text-color);
+    padding: 15px;
+    text-align: left;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.2s;
+    box-shadow: 0 4px 0 var(--secondary-color);
+}
+
+.option-button:hover:not([disabled]) {
+    background-color: #ffe0b2;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 var(--secondary-color);
+}
+
+.option-button.correct {
+    background-color: #a5d6a7;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 0 var(--primary-color);
+    animation: pulse 0.5s 2;
+}
+
+.option-button.incorrect {
+    background-color: #ef9a9a;
+    border-color: var(--error-color);
+    box-shadow: 0 4px 0 var(--error-color);
+}
+
+.feedback-message {
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.feedback-message.correct {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.feedback-message.incorrect {
+    background-color: var(--error-color);
+    color: white;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.next-button {
+    background-color: #03A9F4;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 4px 0 #0288D1;
+    transition: background-color 0.2s;
+}
+
+.next-button:hover {
+    background-color: #0288D1;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.start-screen {
+    background-color: var(--primary-color);
+    color: white;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.start-content {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+}
+
+.start-screen h1 {
+    color: white;
+    font-size: 4em;
+    margin-bottom: 10px;
+}
+
+.start-content p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.warning-text {
+    font-weight: bold;
+    color: #FFEB3B;
+    border: 2px solid #FFEB3B;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.start-button {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #F57C00;
+    transition: all 0.1s;
+}
+
+.start-button:hover {
+    background-color: #F57C00;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #F57C00;
+}
+
+/* ... [Mantenha todo o CSS anterior] ... */
+
+/* TELA DE TRIUNFO */
+
+.triumph-screen {
+    background-color: #03A9F4; /* Azul vibrante */
+    color: white;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 200; /* Acima de tudo */
+}
+
+.triumph-content, .results-screen {
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--text-color);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+    z-index: 201;
+}
+
+.triumph-screen h1 {
+    color: #FF9800; /* Laranja de destaque */
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+#user-initials {
+    padding: 10px;
+    margin: 20px 0;
+    font-size: 1.5em;
+    text-align: center;
+    text-transform: uppercase;
+    width: 150px;
+    border: 3px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+.score-display {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 15px 0;
+}
+
+/* CONFETES - ANIMAÇÃO CSS */
+
+.confetti-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 15px;
+    background-color: transparent;
+    border-radius: 2px;
+    opacity: 0;
+    animation: fall 5s linear infinite;
+}
+
+/* Definição das cores dos confetes */
+.confetti:nth-child(3n) { background-color: #FFEB3B; } /* Amarelo */
+.confetti:nth-child(3n+1) { background-color: #F44336; } /* Vermelho */
+.confetti:nth-child(3n+2) { background-color: #4CAF50; } /* Verde */
+
+/* Animação: queda e rotação aleatória */
+@keyframes fall {
+    0% {
+        transform: translateY(-100px) rotateZ(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotateZ(1080deg);
+        opacity: 0.8;
+    }
+}

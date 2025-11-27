@@ -1,0 +1,902 @@
+[
+    {
+        "id": 1,
+        "difficulty": "Fácil",
+        "question": "Quanto é 2 + 3?",
+        "options": ["4", "5", "6", "1"],
+        "answer": "5",
+        "subject": "Matemática",
+        "reward": "⭐ Medalha de Iniciante em Cálculo!"
+    },
+    {
+        "id": 2,
+        "difficulty": "Fácil",
+        "question": "Qual é a cor do céu em um dia ensolarado?",
+        "options": ["Verde", "Azul", "Amarelo", "Roxo"],
+        "answer": "Azul",
+        "subject": "Ciências",
+        "reward": "🌱 Semente do Conhecimento"
+    },
+    {
+        "id": 3,
+        "difficulty": "Médio",
+        "question": "Qual é a capital do Brasil?",
+        "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+        "answer": "Brasília",
+        "subject": "Geografia",
+        "reward": "🗺️ Bússola Geográfica"
+    },
+    {
+        "id": 4,
+        "difficulty": "Médio",
+        "question": "Qual destas palavras é um substantivo próprio?",
+        "options": ["cachorro", "mesa", "Maria", "correr"],
+        "answer": "Maria",
+        "subject": "Português",
+        "reward": "📖 Livro de Gramática Mágica"
+    },
+    {
+        "id": 5,
+        "difficulty": "Difícil",
+        "question": "Quem proclamou a Independência do Brasil?",
+        "options": ["Tiradentes", "Dom Pedro I", "Princesa Isabel", "Getúlio Vargas"],
+        "answer": "Dom Pedro I",
+        "subject": "História",
+        "reward": "👑 Coroa do Saber Histórico"
+    },
+    {
+        "id": 6,
+        "difficulty": "Difícil",
+        "question": "Quantos lados tem um hexágono?",
+        "options": ["4", "5", "6", "8"],
+        "answer": "6",
+        "subject": "Matemática",
+        "reward": "📐 Esquadro Mestre"
+    },
+    {
+        "id": 7,
+        "difficulty": "Fácil",
+        "question": "Qual é a vogal que vem depois do 'A'?",
+        "options": ["I", "E", "O", "U"],
+        "answer": "E",
+        "subject": "Português",
+        "reward": "✨ Gota de Alfabetização"
+    },
+    {
+        "id": 8,
+        "difficulty": "Fácil",
+        "question": "Quanto é 10 menos 5?",
+        "options": ["4", "5", "6", "7"],
+        "answer": "5",
+        "subject": "Matemática",
+        "reward": "🔢 Contador Rápido"
+    },
+    {
+        "id": 9,
+        "difficulty": "Fácil",
+        "question": "Qual animal faz 'Au-Au'?",
+        "options": ["Gato", "Pato", "Cachorro", "Vaca"],
+        "answer": "Cachorro",
+        "subject": "Ciências",
+        "reward": "🐾 Patinha Amiga"
+    },
+    {
+        "id": 10,
+        "difficulty": "Fácil",
+        "question": "Qual é o nome do país onde vivemos?",
+        "options": ["Argentina", "Brasil", "Chile", "Canadá"],
+        "answer": "Brasil",
+        "subject": "Geografia",
+        "reward": "🇧🇷 Bandeira do Jovem Cidadão"
+    },
+    {
+        "id": 11,
+        "difficulty": "Fácil",
+        "question": "Quantos dedos temos em uma mão?",
+        "options": ["4", "5", "10", "6"],
+        "answer": "5",
+        "subject": "Matemática",
+        "reward": "🖐️ Luva da Soma"
+    },
+    {
+        "id": 12,
+        "difficulty": "Fácil",
+        "question": "Qual é o órgão que usamos para enxergar?",
+        "options": ["Ouvido", "Nariz", "Olho", "Boca"],
+        "answer": "Olho",
+        "subject": "Ciências",
+        "reward": "👁️ Lente de Observação"
+    },
+    {
+        "id": 13,
+        "difficulty": "Fácil",
+        "question": "Complete a frase: 'O gato bebeu o...'?",
+        "options": ["Pão", "Leite", "Sopa", "Chave"],
+        "answer": "Leite",
+        "subject": "Português",
+        "reward": "🥛 Copo de Interpretação"
+    },
+    {
+        "id": 14,
+        "difficulty": "Fácil",
+        "question": "O que a galinha bota?",
+        "options": ["Fruta", "Ovo", "Pedra", "Peixe"],
+        "answer": "Ovo",
+        "subject": "Ciências",
+        "reward": "🥚 Casca do Saber"
+    },
+    {
+        "id": 15,
+        "difficulty": "Fácil",
+        "question": "Qual é a forma da Lua cheia?",
+        "options": ["Quadrado", "Triângulo", "Círculo", "Estrela"],
+        "answer": "Círculo",
+        "subject": "Ciências",
+        "reward": "🌕 Miniatura Lunar"
+    },
+    {
+        "id": 16,
+        "difficulty": "Fácil",
+        "question": "Qual cor representa o sol em muitos desenhos?",
+        "options": ["Verde", "Azul", "Amarelo", "Preto"],
+        "answer": "Amarelo",
+        "subject": "Arte/Ciências",
+        "reward": "☀️ Raio de Luz"
+    },
+    {
+        "id": 17,
+        "difficulty": "Fácil",
+        "question": "O número 10 vem depois de qual número?",
+        "options": ["8", "9", "11", "7"],
+        "answer": "9",
+        "subject": "Matemática",
+        "reward": "🔟 Placa de Chegada"
+    },
+    {
+        "id": 18,
+        "difficulty": "Fácil",
+        "question": "O que usamos para limpar os dentes?",
+        "options": ["Pente", "Sabonete", "Escova", "Martelo"],
+        "answer": "Escova",
+        "subject": "Saúde/Ciências",
+        "reward": "🦷 Dente Saudável"
+    },
+    {
+        "id": 19,
+        "difficulty": "Fácil",
+        "question": "Qual é o dia da semana depois de terça-feira?",
+        "options": ["Segunda", "Quarta", "Sexta", "Domingo"],
+        "answer": "Quarta",
+        "subject": "Português",
+        "reward": "🗓️ Calendário Mágico"
+    },
+    {
+        "id": 20,
+        "difficulty": "Fácil",
+        "question": "Qual é a estação do ano mais quente?",
+        "options": ["Outono", "Inverno", "Primavera", "Verão"],
+        "answer": "Verão",
+        "subject": "Ciências",
+        "reward": "🍦 Picolé Congelado"
+    },
+    {
+        "id": 21,
+        "difficulty": "Fácil",
+        "question": "Qual fruta é geralmente vermelha por fora e branca por dentro?",
+        "options": ["Banana", "Maçã", "Laranja", "Uva"],
+        "answer": "Maçã",
+        "subject": "Ciências",
+        "reward": "🍎 Fruta do Saber"
+    },
+    {
+        "id": 22,
+        "difficulty": "Fácil",
+        "question": "Qual é o nome do nosso planeta?",
+        "options": ["Marte", "Vênus", "Terra", "Júpiter"],
+        "answer": "Terra",
+        "subject": "Geografia",
+        "reward": "🌎 Globo Terrestre Miniatura"
+    },
+    {
+        "id": 23,
+        "difficulty": "Fácil",
+        "question": "Se tenho 4 balas e ganho mais 2, com quantas balas fico?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "6",
+        "subject": "Matemática",
+        "reward": "🍬 Pote de Doces"
+    },
+    {
+        "id": 24,
+        "difficulty": "Fácil",
+        "question": "O que usamos para escrever no caderno?",
+        "options": ["Tesoura", "Lápis", "Régua", "Apito"],
+        "answer": "Lápis",
+        "subject": "Português",
+        "reward": "✏️ Lápis do Escrivão"
+    },
+    {
+        "id": 25,
+        "difficulty": "Fácil",
+        "question": "Que animal é conhecido como o 'Rei da Selva'?",
+        "options": ["Tigre", "Elefante", "Leão", "Macaco"],
+        "answer": "Leão",
+        "subject": "Ciências",
+        "reward": "🦁 Jubarte Real"
+    },
+    {
+        "id": 26,
+        "difficulty": "Fácil",
+        "question": "Qual figura geométrica tem 3 lados?",
+        "options": ["Quadrado", "Círculo", "Triângulo", "Retângulo"],
+        "answer": "Triângulo",
+        "subject": "Matemática",
+        "reward": "🔺 Pico Geométrico"
+    },
+    {
+        "id": 27,
+        "difficulty": "Fácil",
+        "question": "O que as plantas precisam para fazer fotossíntese?",
+        "options": ["Sal", "Açúcar", "Luz do Sol", "Carne"],
+        "answer": "Luz do Sol",
+        "subject": "Ciências",
+        "reward": "🌞 Sol Radiante"
+    },
+    {
+        "id": 28,
+        "difficulty": "Fácil",
+        "question": "Quantas cores principais tem o arco-íris?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7",
+        "subject": "Ciências",
+        "reward": "🌈 Fragmento de Arco-Íris"
+    },
+    {
+        "id": 29,
+        "difficulty": "Fácil",
+        "question": "Qual é o oposto de 'Grande'?",
+        "options": ["Alto", "Largo", "Pequeno", "Gordo"],
+        "answer": "Pequeno",
+        "subject": "Português",
+        "reward": "🤏 Chave Antônima"
+    },
+    {
+        "id": 30,
+        "difficulty": "Fácil",
+        "question": "Onde fica o nosso coração?",
+        "options": ["Perna", "Cabeça", "Peito", "Mão"],
+        "answer": "Peito",
+        "subject": "Ciências",
+        "reward": "❤️ Batedor Cardíaco"
+    },
+    {
+        "id": 31,
+        "difficulty": "Médio",
+        "question": "O plural de 'casa' é...",
+        "options": ["casas", "case", "casinha", "casonas"],
+        "answer": "casas",
+        "subject": "Português",
+        "reward": "➕ Pedra do Plural"
+    },
+    {
+        "id": 32,
+        "difficulty": "Médio",
+        "question": "Qual é o resultado de 4 vezes 6?",
+        "options": ["20", "24", "28", "16"],
+        "answer": "24",
+        "subject": "Matemática",
+        "reward": "✖️ Tabuada Mestra"
+    },
+    {
+        "id": 33,
+        "difficulty": "Médio",
+        "question": "Qual dos rios abaixo é o mais extenso do Brasil?",
+        "options": ["Rio Paraná", "Rio São Francisco", "Rio Amazonas", "Rio Tietê"],
+        "answer": "Rio Amazonas",
+        "subject": "Geografia",
+        "reward": "🌊 Gota Amazônica"
+    },
+    {
+        "id": 34,
+        "difficulty": "Médio",
+        "question": "Em que ano o Brasil foi descoberto?",
+        "options": ["1492", "1500", "1600", "1822"],
+        "answer": "1500",
+        "subject": "História",
+        "reward": "⛵ Caravelas Históricas"
+    },
+    {
+        "id": 35,
+        "difficulty": "Médio",
+        "question": "O que é um adjetivo?",
+        "options": ["Uma ação", "Uma qualidade", "Um lugar", "Um nome"],
+        "answer": "Uma qualidade",
+        "subject": "Português",
+        "reward": "🌟 Estrela Qualificadora"
+    },
+    {
+        "id": 36,
+        "difficulty": "Médio",
+        "question": "Se um relógio marca 14h, que horas são no formato de 12 horas?",
+        "options": ["1h da tarde", "2h da tarde", "12h da tarde", "4h da tarde"],
+        "answer": "2h da tarde",
+        "subject": "Matemática",
+        "reward": "⏱️ Cronômetro da Hora"
+    },
+    {
+        "id": 37,
+        "difficulty": "Médio",
+        "question": "Qual é o principal gás que respiramos?",
+        "options": ["Gás carbônico", "Hidrogênio", "Oxigênio", "Nitrogênio"],
+        "answer": "Oxigênio",
+        "subject": "Ciências",
+        "reward": "💨 Balão de Ar Puro"
+    },
+    {
+        "id": 38,
+        "difficulty": "Médio",
+        "question": "Em qual região do Brasil fica a cidade de Manaus?",
+        "options": ["Sul", "Sudeste", "Nordeste", "Norte"],
+        "answer": "Norte",
+        "subject": "Geografia",
+        "reward": "📍 Marcador Regional"
+    },
+    {
+        "id": 39,
+        "difficulty": "Médio",
+        "question": "Quem assinou a Lei Áurea, acabando com a escravidão no Brasil?",
+        "options": ["Dom Pedro II", "Princesa Isabel", "Marechal Deodoro", "Tiradentes"],
+        "answer": "Princesa Isabel",
+        "subject": "História",
+        "reward": "📜 Pergaminho da Liberdade"
+    },
+    {
+        "id": 40,
+        "difficulty": "Médio",
+        "question": "Qual o nome dado à força que nos mantém no chão?",
+        "options": ["Empuxo", "Força Elétrica", "Gravidade", "Atração"],
+        "answer": "Gravidade",
+        "subject": "Ciências",
+        "reward": "🍎 Maçã de Newton"
+    },
+    {
+        "id": 41,
+        "difficulty": "Médio",
+        "question": "Qual é o maior estado do Brasil em área territorial?",
+        "options": ["Bahia", "Minas Gerais", "Amazonas", "Paraná"],
+        "answer": "Amazonas",
+        "subject": "Geografia",
+        "reward": "🌳 Mapa da Floresta"
+    },
+    {
+        "id": 42,
+        "difficulty": "Médio",
+        "question": "Qual é a classificação da palavra 'rapidamente'?",
+        "options": ["Verbo", "Substantivo", "Advérbio", "Preposição"],
+        "answer": "Advérbio",
+        "subject": "Português",
+        "reward": "⚡ Raio de Velocidade"
+    },
+    {
+        "id": 43,
+        "difficulty": "Médio",
+        "question": "Quanto é 1/2 de 100?",
+        "options": ["25", "50", "10", "100"],
+        "answer": "50",
+        "subject": "Matemática",
+        "reward": "➗ Fatiador de Números"
+    },
+    {
+        "id": 44,
+        "difficulty": "Médio",
+        "question": "Qual é o menor osso do corpo humano?",
+        "options": ["Fêmur", "Estribo", "Clavícula", "Mandíbula"],
+        "answer": "Estribo",
+        "subject": "Ciências",
+        "reward": "👂 Orelha Biônica"
+    },
+    {
+        "id": 45,
+        "difficulty": "Médio",
+        "question": "Quem foi o primeiro presidente do Brasil?",
+        "options": ["Getúlio Vargas", "Dom Pedro I", "Marechal Deodoro da Fonseca", "Floriano Peixoto"],
+        "answer": "Marechal Deodoro da Fonseca",
+        "subject": "História",
+        "reward": "🎖️ Medalha Presidencial"
+    },
+    {
+        "id": 46,
+        "difficulty": "Médio",
+        "question": "Qual é o ponto cardeal oposto ao Norte?",
+        "options": ["Leste", "Oeste", "Sul", "Nordeste"],
+        "answer": "Sul",
+        "subject": "Geografia",
+        "reward": "🧭 Rosa dos Ventos"
+    },
+    {
+        "id": 47,
+        "difficulty": "Médio",
+        "question": "Em qual tempo verbal está a frase: 'Eu comi o bolo'?",
+        "options": ["Presente", "Futuro", "Passado (Pretérito)", "Infinitivo"],
+        "answer": "Passado (Pretérito)",
+        "subject": "Português",
+        "reward": "🕰️ Máquina do Tempo Verbal"
+    },
+    {
+        "id": 48,
+        "difficulty": "Médio",
+        "question": "Qual a medida de um ângulo reto?",
+        "options": ["45 graus", "90 graus", "180 graus", "360 graus"],
+        "answer": "90 graus",
+        "subject": "Matemática",
+        "reward": "📏 Transferidor Exato"
+    },
+    {
+        "id": 49,
+        "difficulty": "Médio",
+        "question": "Qual o processo em que a água líquida vira vapor?",
+        "options": ["Condensação", "Solidificação", "Evaporação", "Sublimação"],
+        "answer": "Evaporação",
+        "subject": "Ciências",
+        "reward": "☁️ Nuvem do Ciclo"
+    },
+    {
+        "id": 50,
+        "difficulty": "Médio",
+        "question": "Qual o bioma predominante no Nordeste brasileiro?",
+        "options": ["Pantanal", "Amazônia", "Caatinga", "Pampa"],
+        "answer": "Caatinga",
+        "subject": "Geografia",
+        "reward": "🌵 Cacto do Sertão"
+    },
+    {
+        "id": 51,
+        "difficulty": "Médio",
+        "question": "Qual monarca europeu foi o patrono da colonização brasileira?",
+        "options": ["Rei da Espanha", "Rainha da Inglaterra", "Rei de Portugal", "Rei da França"],
+        "answer": "Rei de Portugal",
+        "subject": "História",
+        "reward": "👑 Brasão Real"
+    },
+    {
+        "id": 52,
+        "difficulty": "Médio",
+        "question": "Quantos meses tem um trimestre?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "3",
+        "subject": "Matemática",
+        "reward": "📅 Trio Temporal"
+    },
+    {
+        "id": 53,
+        "difficulty": "Médio",
+        "question": "Qual é o principal componente do nosso sangue que transporta oxigênio?",
+        "options": ["Plaquetas", "Glóbulos brancos", "Plasma", "Glóbulos vermelhos"],
+        "answer": "Glóbulos vermelhos",
+        "subject": "Ciências",
+        "reward": "💉 Gota de Vida"
+    },
+    {
+        "id": 54,
+        "difficulty": "Médio",
+        "question": "A palavra 'fácil' é paroxítona, oxítona ou proparoxítona?",
+        "options": ["Oxítona", "Paroxítona", "Proparoxítona", "Nenhuma"],
+        "answer": "Paroxítona",
+        "subject": "Português",
+        "reward": "🗣️ Sotaque Acentuado"
+    },
+    {
+        "id": 55,
+        "difficulty": "Médio",
+        "question": "O que significa a sigla 'IBGE'?",
+        "options": ["Instituto Brasileiro de Geografia e Estatística", "Índice Brasileiro de Geração de Energia", "Instituto de Biologia e Genética Experimental", "Indústria Brasileira de Gráficos e Editores"],
+        "answer": "Instituto Brasileiro de Geografia e Estatística",
+        "subject": "Geografia",
+        "reward": "📊 Tabela Estatística"
+    },
+    {
+        "id": 56,
+        "difficulty": "Médio",
+        "question": "Em qual hemisfério a maior parte do Brasil está localizada?",
+        "options": ["Norte", "Sul", "Oeste", "Leste"],
+        "answer": "Sul",
+        "subject": "Geografia",
+        "reward": "⬇️ Placa do Hemisfério Sul"
+    },
+    {
+        "id": 57,
+        "difficulty": "Médio",
+        "question": "Qual é o nome da primeira civilização conhecida na Mesopotâmia?",
+        "options": ["Egípcia", "Romana", "Suméria", "Grega"],
+        "answer": "Suméria",
+        "subject": "História",
+        "reward": "🏺 Tablete de Argila"
+    },
+    {
+        "id": 58,
+        "difficulty": "Médio",
+        "question": "Qual o resultado da divisão de 81 por 9?",
+        "options": ["7", "8", "9", "10"],
+        "answer": "9",
+        "subject": "Matemática",
+        "reward": "➗ Lupa da Divisão"
+    },
+    {
+        "id": 59,
+        "difficulty": "Médio",
+        "question": "Qual tipo de animal tem o corpo coberto por penas?",
+        "options": ["Peixes", "Répteis", "Mamíferos", "Aves"],
+        "answer": "Aves",
+        "subject": "Ciências",
+        "reward": "🐦 Pena Flutuante"
+    },
+    {
+        "id": 60,
+        "difficulty": "Médio",
+        "question": "Qual o sinônimo de 'alegre'?",
+        "options": ["Triste", "Devagar", "Contente", "Bravo"],
+        "answer": "Contente",
+        "subject": "Português",
+        "reward": "😊 Emoji Sinônimo"
+    },
+    {
+        "id": 61,
+        "difficulty": "Médio",
+        "question": "Qual o evento que marcou o fim da Idade Antiga e o início da Idade Média?",
+        "options": ["Revolução Francesa", "Queda do Império Romano do Ocidente", "Descobrimento da América", "Fim da Primeira Guerra Mundial"],
+        "answer": "Queda do Império Romano do Ocidente",
+        "subject": "História",
+        "reward": "🏛️ Ruína Histórica"
+    },
+    {
+        "id": 62,
+        "difficulty": "Médio",
+        "question": "Qual o nome da linha imaginária que divide o planeta em Hemisfério Norte e Sul?",
+        "options": ["Meridiano de Greenwich", "Círculo Polar Ártico", "Trópico de Câncer", "Linha do Equador"],
+        "answer": "Linha do Equador",
+        "subject": "Geografia",
+        "reward": "🌐 Linha Geográfica"
+    },
+    {
+        "id": 63,
+        "difficulty": "Médio",
+        "question": "Qual o valor de 150 + 75?",
+        "options": ["200", "225", "250", "175"],
+        "answer": "225",
+        "subject": "Matemática",
+        "reward": "💰 Moeda de Ouro"
+    },
+    {
+        "id": 64,
+        "difficulty": "Médio",
+        "question": "Qual o principal agente causador de doenças como gripe e resfriado?",
+        "options": ["Bactérias", "Fungos", "Protozoários", "Vírus"],
+        "answer": "Vírus",
+        "subject": "Ciências",
+        "reward": "🔬 Microscópio de Bolso"
+    },
+    {
+        "id": 65,
+        "difficulty": "Médio",
+        "question": "Qual é a classificação gramatical da palavra 'quem'?",
+        "options": ["Substantivo", "Advérbio", "Pronome", "Interjeição"],
+        "answer": "Pronome",
+        "subject": "Português",
+        "reward": "❓ Ponto de Interrogação"
+    },
+    {
+        "id": 66,
+        "difficulty": "Médio",
+        "question": "Quem foi o líder da Inconfidência Mineira?",
+        "options": ["Dom Pedro I", "Tiradentes", "Zumbi dos Palmares", "José Bonifácio"],
+        "answer": "Tiradentes",
+        "subject": "História",
+        "reward": "🗝️ Chave da Conjuração"
+    },
+    {
+        "id": 67,
+        "difficulty": "Médio",
+        "question": "Qual o nome da camada de gás que envolve a Terra e nos protege do Sol?",
+        "options": ["Litosfera", "Hidrosfera", "Atmosfera", "Biosfera"],
+        "answer": "Atmosfera",
+        "subject": "Ciências",
+        "reward": "🛡️ Escudo de Gás"
+    },
+    {
+        "id": 68,
+        "difficulty": "Médio",
+        "question": "Qual o resultado da operação 5 x 5 + 5?",
+        "options": ["30", "50", "25", "15"],
+        "answer": "30",
+        "subject": "Matemática",
+        "reward": "🧩 Quebra-Cabeça Numérico"
+    },
+    {
+        "id": 69,
+        "difficulty": "Médio",
+        "question": "Qual o nome que se dá ao conjunto de mapas?",
+        "options": ["Enciclopédia", "Atlas", "Bússola", "Globo"],
+        "answer": "Atlas",
+        "subject": "Geografia",
+        "reward": "📚 Livro de Viagens"
+    },
+    {
+        "id": 70,
+        "difficulty": "Médio",
+        "question": "Qual o nome do acento usado na palavra 'vovô'?",
+        "options": ["Agudo", "Grave", "Circunflexo", "Til"],
+        "answer": "Circunflexo",
+        "subject": "Português",
+        "reward": "🎩 Chapéu Acentuado"
+    },
+    {
+        "id": 71,
+        "difficulty": "Difícil",
+        "question": "Qual é o principal bioma da Região Centro-Oeste do Brasil?",
+        "options": ["Pampa", "Mata Atlântica", "Cerrado", "Caatinga"],
+        "answer": "Cerrado",
+        "subject": "Geografia",
+        "reward": "🌾 Semente do Cerrado"
+    },
+    {
+        "id": 72,
+        "difficulty": "Difícil",
+        "question": "Qual o nome do osso que protege o cérebro?",
+        "options": ["Costela", "Fêmur", "Crânio", "Tíbia"],
+        "answer": "Crânio",
+        "subject": "Ciências",
+        "reward": "🧠 Capacete Cerebral"
+    },
+    {
+        "id": 73,
+        "difficulty": "Difícil",
+        "question": "O que a conjunção 'portanto' expressa?",
+        "options": ["Adição", "Oposição", "Conclusão", "Alternância"],
+        "answer": "Conclusão",
+        "subject": "Português",
+        "reward": "💡 Lâmpada da Ideia Final"
+    },
+    {
+        "id": 74,
+        "difficulty": "Difícil",
+        "question": "A soma dos ângulos internos de um triângulo é:",
+        "options": ["90 graus", "180 graus", "270 graus", "360 graus"],
+        "answer": "180 graus",
+        "subject": "Matemática",
+        "reward": "📐 Teorema de Geometria"
+    },
+    {
+        "id": 75,
+        "difficulty": "Difícil",
+        "question": "Qual era o nome do movimento que buscava a igualdade de direitos para os negros nos EUA, liderado por Martin Luther King Jr.?",
+        "options": ["Revolução Cultural", "Direitos Civis", "Guerra Fria", "Voto Livre"],
+        "answer": "Direitos Civis",
+        "subject": "História",
+        "reward": "✊ Símbolo da Igualdade"
+    },
+    {
+        "id": 76,
+        "difficulty": "Difícil",
+        "question": "Qual das seguintes estruturas é responsável pela respiração das plantas?",
+        "options": ["Raiz", "Flor", "Estômatos", "Clorofila"],
+        "answer": "Estômatos",
+        "subject": "Ciências",
+        "reward": "🍃 Folha Respiratória"
+    },
+    {
+        "id": 77,
+        "difficulty": "Difícil",
+        "question": "Se um trem viaja a 60 km/h, quanto tempo ele leva para percorrer 180 km?",
+        "options": ["2 horas", "3 horas", "4 horas", "6 horas"],
+        "answer": "3 horas",
+        "subject": "Matemática",
+        "reward": "🚂 Bilhete de Viagem Rápida"
+    },
+    {
+        "id": 78,
+        "difficulty": "Difícil",
+        "question": "Qual o significado da palavra 'ubíquo'?",
+        "options": ["Raro", "Veloz", "Presente em todos os lugares", "Antigo"],
+        "answer": "Presente em todos os lugares",
+        "subject": "Português",
+        "reward": "🌍 Olho Onipresente"
+    },
+    {
+        "id": 79,
+        "difficulty": "Difícil",
+        "question": "Qual o país da América do Sul que não faz fronteira com o Brasil?",
+        "options": ["Uruguai", "Argentina", "Chile", "Colômbia"],
+        "answer": "Chile",
+        "subject": "Geografia",
+        "reward": "🏔️ Cordilheira Andina"
+    },
+    {
+        "id": 80,
+        "difficulty": "Difícil",
+        "question": "Qual foi a principal causa da Crise de 1929 (Grande Depressão)?",
+        "options": ["Escassez de Petróleo", "Quebra da Bolsa de Nova York", "Guerra Civil Americana", "Aumento da Dívida Externa"],
+        "answer": "Quebra da Bolsa de Nova York",
+        "subject": "História",
+        "reward": "💸 Moeda Histórica"
+    },
+    {
+        "id": 81,
+        "difficulty": "Difícil",
+        "question": "Qual é a unidade de medida padrão para a força?",
+        "options": ["Watt", "Joule", "Newton", "Pascal"],
+        "answer": "Newton",
+        "subject": "Ciências",
+        "reward": "🏋️ Peso da Força"
+    },
+    {
+        "id": 82,
+        "difficulty": "Difícil",
+        "question": "O que significa dizer que um verbo está no 'gerúndio'?",
+        "options": ["É uma ordem", "A ação já acabou", "A ação está em andamento", "A ação vai começar"],
+        "answer": "A ação está em andamento",
+        "subject": "Português",
+        "reward": "🏃 Verbo em Movimento"
+    },
+    {
+        "id": 83,
+        "difficulty": "Difícil",
+        "question": "Quanto é o número Pi aproximadamente?",
+        "options": ["3.10", "3.14", "3.16", "3.20"],
+        "answer": "3.14",
+        "subject": "Matemática",
+        "reward": "🥧 Fragmento de Pi"
+    },
+    {
+        "id": 84,
+        "difficulty": "Difícil",
+        "question": "Qual o tipo de rocha formada a partir do resfriamento do magma?",
+        "options": ["Sedimentar", "Metamórfica", "Ígnea", "Basáltica"],
+        "answer": "Ígnea",
+        "subject": "Geografia/Ciências",
+        "reward": "🌋 Rocha Vulcânica"
+    },
+    {
+        "id": 85,
+        "difficulty": "Difícil",
+        "question": "Qual é o prefixo que indica 'mil' em medidas (ex: Quilômetro)?",
+        "options": ["Centi", "Deca", "Quilo", "Micro"],
+        "answer": "Quilo",
+        "subject": "Matemática",
+        "reward": "💯 Multiplicador de Mil"
+    },
+    {
+        "id": 86,
+        "difficulty": "Difícil",
+        "question": "Qual é o principal escritor do Movimento Romantismo no Brasil, autor de 'Iracema'?",
+        "options": ["Machado de Assis", "José de Alencar", "Carlos Drummond de Andrade", "Érico Veríssimo"],
+        "answer": "José de Alencar",
+        "subject": "Português",
+        "reward": "🖋️ Caneta de Escritor"
+    },
+    {
+        "id": 87,
+        "difficulty": "Difícil",
+        "question": "Onde está localizada a maior barreira de corais do mundo?",
+        "options": ["Mar Mediterrâneo", "Caribe", "Austrália", "Ilhas Maldivas"],
+        "answer": "Austrália",
+        "subject": "Geografia",
+        "reward": "🐠 Coral Precioso"
+    },
+    {
+        "id": 88,
+        "difficulty": "Difícil",
+        "question": "Qual o nome do processo de divisão celular que forma células sexuais (gametas)?",
+        "options": ["Mitose", "Meiose", "Clonagem", "Mutação"],
+        "answer": "Meiose",
+        "subject": "Ciências",
+        "reward": "🧬 Fio de DNA"
+    },
+    {
+        "id": 89,
+        "difficulty": "Difícil",
+        "question": "Quem foi o responsável pela Reforma Protestante no século XVI?",
+        "options": ["João Calvino", "Martinho Lutero", "Henrique VIII", "Papa Leão X"],
+        "answer": "Martinho Lutero",
+        "subject": "História",
+        "reward": "✝️ Tábua das Teses"
+    },
+    {
+        "id": 90,
+        "difficulty": "Difícil",
+        "question": "Qual é a fórmula da área de um círculo?",
+        "options": ["A = 2 x Pi x r", "A = Pi x r x r", "A = r x r", "A = 2r"],
+        "answer": "A = Pi x r x r",
+        "subject": "Matemática",
+        "reward": "⭕ Círculo Perfeito"
+    },
+    {
+        "id": 91,
+        "difficulty": "Difícil",
+        "question": "Qual é a classificação da oração subordinada 'que está na mesa' na frase: 'O livro que está na mesa é meu'?",
+        "options": ["Substantiva Objetiva Direta", "Adjetiva Restritiva", "Adverbial Causal", "Coordenada Explicativa"],
+        "answer": "Adjetiva Restritiva",
+        "subject": "Português",
+        "reward": "🔗 Elo Sintático"
+    },
+    {
+        "id": 92,
+        "difficulty": "Difícil",
+        "question": "Qual gás é o principal responsável pelo efeito estufa na Terra?",
+        "options": ["Oxigênio", "Nitrogênio", "Metano", "Gás Carbônico"],
+        "answer": "Gás Carbônico",
+        "subject": "Ciências",
+        "reward": "🔥 Esfera de Calor"
+    },
+    {
+        "id": 93,
+        "difficulty": "Difícil",
+        "question": "Em qual Guerra Mundial o Brasil participou enviando a Força Expedicionária Brasileira (FEB)?",
+        "options": ["Primeira Guerra Mundial", "Segunda Guerra Mundial", "Guerra do Paraguai", "Guerra Hispano-Americana"],
+        "answer": "Segunda Guerra Mundial",
+        "subject": "História",
+        "reward": "🛡️ Escudo do Soldado"
+    },
+    {
+        "id": 94,
+        "difficulty": "Difícil",
+        "question": "O que é um 'isótopo'?",
+        "options": ["Átomos com o mesmo número de nêutrons", "Átomos com o mesmo número de prótons, mas diferente número de nêutrons", "Moléculas de água", "Elementos radioativos"],
+        "answer": "Átomos com o mesmo número de prótons, mas diferente número de nêutrons",
+        "subject": "Ciências",
+        "reward": "⚛️ Núcleo Atômico"
+    },
+    {
+        "id": 95,
+        "difficulty": "Difícil",
+        "question": "Qual é o nome da corrente de ar que influencia o clima do sul do Brasil, vinda do Polo Sul?",
+        "options": ["El Niño", "Corrente do Golfo", "Frente Fria", "Monções"],
+        "answer": "Frente Fria",
+        "subject": "Geografia",
+        "reward": "🌬️ Soprador de Vento"
+    },
+    {
+        "id": 96,
+        "difficulty": "Difícil",
+        "question": "Se X + 5 = 12, qual é o valor de X?",
+        "options": ["5", "7", "10", "17"],
+        "answer": "7",
+        "subject": "Matemática",
+        "reward": "🧮 Chave da Álgebra"
+    },
+    {
+        "id": 97,
+        "difficulty": "Difícil",
+        "question": "Qual é o recurso estilístico que consiste em usar uma palavra com sentido figurado, por comparação implícita (ex: 'seus olhos eram estrelas')?",
+        "options": ["Hipérbole", "Metáfora", "Personificação", "Ironia"],
+        "answer": "Metáfora",
+        "subject": "Português",
+        "reward": "🌟 Estrela da Linguagem"
+    },
+    {
+        "id": 98,
+        "difficulty": "Difícil",
+        "question": "Qual evento histórico aconteceu em 7 de setembro de 1822?",
+        "options": ["Proclamação da República", "Fim da escravidão", "Inconfidência Mineira", "Independência do Brasil"],
+        "answer": "Independência do Brasil",
+        "subject": "História",
+        "reward": "🐎 Espada Imperial"
+    },
+    {
+        "id": 99,
+        "difficulty": "Difícil",
+        "question": "Qual é o nome da camada da Terra onde se encontram as placas tectônicas?",
+        "options": ["Núcleo", "Litosfera", "Manto", "Estratosfera"],
+        "answer": "Litosfera",
+        "subject": "Geografia/Ciências",
+        "reward": "⛏️ Picareta Geológica"
+    },
+    {
+        "id": 100,
+        "difficulty": "Difícil",
+        "question": "Qual o resultado da operação 100 / 5 x 2?",
+        "options": ["10", "40", "20", "50"],
+        "answer": "40",
+        "subject": "Matemática",
+        "reward": "🥇 Medalha do Mestre Final"
+    }
+]
